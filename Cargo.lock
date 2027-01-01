@@ -275,9 +275,9 @@ dependencies = [
 
 [[package]]
 name = "magnus"
-version = "0.9.0"
+version = "0.9.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "379d50b6eea4ca84074ccd3e551eb9b07f7865194d5b3198325317e9ef78e5e9"
+checksum = "f5cb4c6226d714965aed0d021568f881258209b3002ee86a4ef362aebb0518e0"
 dependencies = [
  "magnus-macros",
  "rb-sys",
